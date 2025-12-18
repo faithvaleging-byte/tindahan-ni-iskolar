@@ -1,0 +1,136 @@
+.hero {
+  background: linear-gradient(135deg, var(--indigo), var(--sky));
+  padding: 70px 20px;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.hero p {
+  opacity: 0.9;
+  font-size: 16px;
+}
+
+.search-bar {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.search-bar input {
+  padding: 12px;
+  width: 280px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-bar button {
+  background: var(--pink);
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.search-bar button:hover {
+  background: #db2777;
+}
+
+/* ✅ POSTS SECTION */
+.posts-section {
+  padding: 50px 30px;
+}
+
+.section-title {
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-size: 28px;
+  color: var(--indigo);
+  margin-bottom: 30px;
+}
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.post-card {
+  background: white;
+  border-radius: 18px;
+  padding: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  transition: 0.25s ease;
+  position: relative;
+}
+
+.post-card:hover {
+  transform: translateY(-6px);
+}
+
+.post-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.post-card h3 {
+  font-family: "Poppins", sans-serif;
+  color: var(--indigo);
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.price {
+  color: var(--pink);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.desc {
+  font-size: 14px;
+  margin-top: 4px;
+  color: var(--gray);
+}
+
+.category {
+  color: var(--sky);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.contact {
+  margin-top: 8px;
+  color: var(--dark-indigo);
+  font-size: 14px;
+}
+
+.status {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 5px 12px;
+  background: var(--indigo);
+  color: white;
+  font-size: 11px;
+  border-radius: 20px;
+  text-transform: capitalize;
+}
+
+.no-posts {
+  text-align: center;
+  color: var(--gray);
+  font-style: italic;
+}

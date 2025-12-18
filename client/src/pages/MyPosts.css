@@ -1,0 +1,94 @@
+.my-posts-container {
+  padding: 50px 40px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--snow), #eef2ff);
+}
+
+.my-title {
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-size: 32px;
+  color: var(--indigo);
+  margin-bottom: 30px;
+}
+
+.no-posts {
+  text-align: center;
+  color: var(--gray);
+  font-style: italic;
+}
+
+.my-posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.my-post-card {
+  background: white;
+  border-radius: 18px;
+  padding: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  transition: 0.25s ease;
+}
+
+.my-post-card:hover {
+  transform: translateY(-6px);
+}
+
+.my-post-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.my-post-card h3 {
+  margin-top: 10px;
+  color: var(--indigo);
+  font-family: "Poppins", sans-serif;
+}
+
+.price {
+  color: var(--pink);
+  font-weight: 700;
+}
+
+.status {
+  font-size: 13px;
+  color: var(--dark-indigo);
+  margin-top: 6px;
+}
+
+/* ✅ BUTTONS */
+.my-buttons {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.sold-btn {
+  background: var(--sky);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sold-btn:hover {
+  background: #0284c7;
+}
+
+.delete-btn {
+  background: var(--pink);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background: #db2777;
+}

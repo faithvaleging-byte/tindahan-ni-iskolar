@@ -1,0 +1,35 @@
+/* 👇 GLOBAL COLOR PALETTE */
+:root {
+  --indigo: #4F46E5;
+  --dark-indigo: #4338CA;
+  --pink: #EC4899;
+  --sky: #0EA5E9;
+  --snow: #F8FAFC;
+  --gray: #334155;
+}
+
+/* 👇 GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 👇 GLOBAL BODY STYLING */
+body {
+  background: linear-gradient(135deg, var(--snow), #eef2ff);
+  color: var(--gray);
+  font-family: "Inter", sans-serif;
+  line-height: 1.5;
+}
+
+/* 👇 GLOBAL INPUT AND BUTTON FIXES */
+input, button, textarea, select {
+  outline: none;
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
